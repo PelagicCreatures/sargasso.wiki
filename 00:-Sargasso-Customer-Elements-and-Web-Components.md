@@ -1,7 +1,6 @@
-## Simple, Fast, Supervised Javascript Element Controllers framework for Web Sites and Progressive Web Apps.
+### Simple, Fast, Supervised Javascript Element Controllers framework for Web Sites and Progressive Web Apps.
 
-### [@pelagiccreatures/sargasso](https://www.npmjs.com/package/@pelagiccreatures/sargasso)
-
+[@pelagiccreatures/sargasso](https://www.npmjs.com/package/@pelagiccreatures/sargasso)
 
 ```
 @author Michael Rhodes (except where noted)
