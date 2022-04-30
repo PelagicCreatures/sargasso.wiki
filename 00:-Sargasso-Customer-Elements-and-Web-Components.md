@@ -9,25 +9,20 @@
 Made in Barbados 🇧🇧 Copyright © 2020-2022 Michael Rhodes
 ```
 
-### Sargasso implements modern tools for:
+### Sargasso Is a Framework for:
 * Web pages
 * PWA (Progressive Web Apps)
 * SPA (single-page applications)
 
 ### Key features
-* Element controller management for creation and clean destruction of custom elements as content changes
-* Fast, Debounced UI Events ('resize','scroll', etc.)
+* Supervises creation and clean destruction of custom elements as content changes
+* Fast, Debounced UI Events ('resize', 'scroll', etc.)
 * PWA/SPA friendly event handlers for elements ('click', 'touch', etc.)
-* Simplified CSS class & CSS style manipulation
 * Web worker management and event subscriptions
-* Templating & Rendering of element content which automatically re-renders when data changes
-
-### Sargasso uses the latest javascript browser capabilities:
-* Custom Elements
-* Web Workers
+* Observable Data (proxy/reflect)
+* Simplified CSS class & CSS style manipulation
 * Weak Map metadata
-* Animation Frames for clean page updates
-* Proxy / Reflect for Observable data
+* Animation Frames
 * Template literals and rendering tools such as [lit-html](https://lit-html.polymer-project.org/)
 * Shadow DOM
 
@@ -46,3 +41,5 @@ The Sargasso ecosystem includes modules for:
 API Stable
 
 We are trying to keep this project as forward looking so as to not burden this framework with lots of obsolete junk and polyfills so while it will probably not work on *every* ancient browser, it will work on any *reasonably* modern one. If you run into any problems, have questions, want to help or have any feedback let us know by opening a github issue.
+
+
