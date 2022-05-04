@@ -36,10 +36,9 @@ The superclass `SargassoComponent` add some extended behavior to Sargasso which 
 | method | description |
 | ----- | ------ |
 | buildTemplate | build the component's markup based on attributes |
+| didRender | hook to take any needed post render actions |
 
-Beyond this functionality, the component has to instantiate MDC Ripple on the button and destroy it on sleep. To accomplish this we have to keep an array of instantiate MDC components `toDestroy` override `_render` to get a chance to do the instantiation, and `sleep` to do the cleanup. 
-
-(Sargasso.render() is debounced so we have to use the private function called by the debouncer which is not optimal. TODO: promote this functionality to SargassoComponent 'cuz it's ugly)
+Beyond this functionality, the component has to instantiate MDC Ripple on the button and destroy it on sleep. To accomplish this we have to keep an array of instantiate MDC components `toDestroy` override `didRender()` to get a chance to do the instantiation, and `sleep()` to do the cleanup. 
 
 ### Button Component
 ```javascript
@@ -150,8 +149,8 @@ class Button extends SargassoComponent {
     super.sleep()
   }
 
-  _render () {
-    super._render()
+  didRender () {
+    super.didRender()
     this.instantiateMDC()
   }
 
