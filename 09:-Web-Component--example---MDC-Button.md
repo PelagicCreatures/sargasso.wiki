@@ -22,7 +22,8 @@ You can apply a theme to the component using css variables:
 }
 ```
 
-[Try It](https://stackblitz.com/edit/web-platform-vqw1ua)
+
+[Try It](https://stackblitz.com/edit/web-platform-xb4r1j)
 
 ### SargassoComponent
 The superclass `SargassoComponent` add some extended behavior to Sargasso which assist in building web components which react changes to attributes.
