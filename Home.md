@@ -55,7 +55,7 @@ While we wait for universal `importmap` support in all browsers you can use [es-
   <!-- html here -->
 
   <!-- use javascript modules in browser -->
-  <script async src="https://unpkg.com/es-module-shims@0.13.1/dist/es-module-shims.js"></script>
+  <script async src="https://unpkg.com/es-module-shims/dist/es-module-shims.js"></script>
   <script type="importmap">
   {
     "imports": {
